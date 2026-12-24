@@ -1,15 +1,15 @@
-Date: Thu, 24 Dec 2026 11:46:18 +0000
+Date: Thu, 24 Dec 2026 11:55:32 +0000
 Label: MojOS
 Origin: MojOS
 MD5Sum:
- 4c0e1d4b1a9d5e8a21202fd9eff0ce60              530 Packages
- da73b3789b075844bcdfae07993a5501              386 Packages.gz
+ 2002f1e6888ff6cb5f7e321e586da545              530 Packages
+ 910c800b26ac84bb5e139aff34b0b22e              389 Packages.gz
 SHA1:
- 1dabd009a6b024f67ce19b8ff89f1fe400a95daa              530 Packages
- e8c4da67dc0030240c064d3df8d213db1c709d43              386 Packages.gz
+ 57f10c5964c66e742df3793c3c5054081913c8d1              530 Packages
+ e00438bfc4dc86acb76611811d21fcf977a93ac2              389 Packages.gz
 SHA256:
- 3fd86b5b953263beeb52116ed0b965f1ca7d7ba71099ced39afc7413231aac7d              530 Packages
- 955a3d95461b0134d9e38d79009bc3ff1ac9d5a90f1504dbaa9c8ef2d8ae2d38              386 Packages.gz
+ f928ce61916f86918845d1c9f1369444877a71b934c026b4a8f1ba13956bafde              530 Packages
+ 33e9cda72a018066d2293e61767fe6fae03ec5d20bf882ab13e96f213cca92da              389 Packages.gz
 SHA512:
- 81d4ba3f994ad1499acb8ac18ebcc374294febf9537b1c392410a016d3db297c39f9f85cf2e2d997188af74ced31147bd643af1aa950ccea524b77c6e52cc728              530 Packages
- ca2ebfea2919b95270358747d7267ed01898a05af0bf3d7dfeb9fb59ae335372e1f3aceeb56f6af79c66157ad6fac8775a4df1a31bfa1527a4f1ea1c5e39de11              386 Packages.gz
+ 91515ff3f7ca8d8672fc17883d0333912d61ac0444a4ae5b3f230edac58f42c4998c85faafb4c264c610ad58cdd4129c9601a26c996cb83bb68a266f31af86ac              530 Packages
+ 49348f6246a1e4d361fa3d404d579eb9f88160eef236fc63a7dae26287ff4c8b20fe3576457f517640a0de4e660cf35676d4f8d2ff87320956dd3842ef41bbb0              389 Packages.gz
