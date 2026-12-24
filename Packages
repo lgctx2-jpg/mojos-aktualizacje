@@ -1,13 +1,13 @@
 Package: mojos-system
 Architecture: all
-Version: 13.202612241155
+Version: 13.202612241156
 Priority: optional
 Maintainer: MojOS <aktualizacje@mojos>
-Filename: ./mojos-system_13.202612241155_all.deb
-Size: 3650944
-MD5sum: f1f17db6cc6bc0513e34684e0dd6824e
-SHA1: c1487798afd3e44e1f78f4e4b7883b83aaf1e3eb
-SHA256: 264fa4cdf7f6ce6ceff87841e31985b3fe97cc08a1b143556190cc20be088a3f
-SHA512: 5c78b370f5dbf30d86f422b4f07bf4ab1e56aebfb1f23a383f1a6e12008a3b8b08a6323b5dee68b53a577567531b1db44ba22534b2efac83545da2e6cda2aa93
+Filename: ./mojos-system_13.202612241156_all.deb
+Size: 3650964
+MD5sum: 84d7b4a6159065124554a3cc6f399e6c
+SHA1: 3b12129c9533be42c3a3a5d0ae5d9014c5e94e56
+SHA256: b9e0a875147a85873c27bc1149d638ec154e6b1bbbc12c6a609cdf6c98d3c8fb
+SHA512: 27b1c32355e7e93ddc857970f71928612e01a2fdd5083ac334ef7379c17fd5c7897fc783f178b9e59b165eb78ad02b6d389feafe521997226b1788d2d8bd782b
 Description: Pulpit i programy systemu MojOS
 
