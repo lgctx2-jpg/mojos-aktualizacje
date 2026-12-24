@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Thu, 24 Dec 2026 11:46:18 +0000
+Label: MojOS
+Origin: MojOS
+MD5Sum:
+ 4c0e1d4b1a9d5e8a21202fd9eff0ce60              530 Packages
+ da73b3789b075844bcdfae07993a5501              386 Packages.gz
+SHA1:
+ 1dabd009a6b024f67ce19b8ff89f1fe400a95daa              530 Packages
+ e8c4da67dc0030240c064d3df8d213db1c709d43              386 Packages.gz
+SHA256:
+ 3fd86b5b953263beeb52116ed0b965f1ca7d7ba71099ced39afc7413231aac7d              530 Packages
+ 955a3d95461b0134d9e38d79009bc3ff1ac9d5a90f1504dbaa9c8ef2d8ae2d38              386 Packages.gz
+SHA512:
+ 81d4ba3f994ad1499acb8ac18ebcc374294febf9537b1c392410a016d3db297c39f9f85cf2e2d997188af74ced31147bd643af1aa950ccea524b77c6e52cc728              530 Packages
+ ca2ebfea2919b95270358747d7267ed01898a05af0bf3d7dfeb9fb59ae335372e1f3aceeb56f6af79c66157ad6fac8775a4df1a31bfa1527a4f1ea1c5e39de11              386 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQHHBAEBCgAxFiEEmfZZT2ZOP0QSaiSg75lqKoLB9N4FAmstBgoTHGFrdHVhbGl6
+YWNqZUBtb2pvcwAKCRDvmWoqgsH03pBlDACDKrbAjdeKxPKscPf60OM5eBF6YzQ+
+a9RRIlB9hjzE5E1PDWoDK9UNUX8nlz0T18KN/rOy9t6Q1hoGt3kWL4qeqohl7ZIT
+RKjQ2ADRmJNJc6CVWpuOEsxdMtqsmTWim9xhrlZ42Mf3OYQYj4CuQ9pwWBkpVF9T
+1rT8dfVAtGUh3oBoeJZ+SRoEt9qot8m0A8dWzBvt4bykVIwwWHHgNjdZkMxjJdf4
+UPmlsjY0mlDpTm6JL3wMGq3uNrPQS6GjNohGkkq5bnWs8U1BGDrnetqgp9R+HGYT
+CyHfv9HDml0qqNrt23Zukbhe6dRyl1fKBsd43+QSiRClNFkWmyuPORo6dbYNc1af
+2goIViz6Yxzs6s+JgQkJZvLtZ8bEzTUttlz+5L5SFozbGZT5/pTAucGknTPvaV+e
+NR+K3OPGkIZuVfRf+nnZALPQ6wk/dWRjFIlm31ky+IgLHcMGf+lyUy7G8NGgFqUz
+UjmU8rwswvFPOA5GdM7I+8kRyoRU5cbVD0M=
+=8gcg
+-----END PGP SIGNATURE-----
